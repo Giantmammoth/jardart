@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    @apply bg-ivoire text-gris-pierre font-body antialiased;
+  }
+
+  body {
+    @apply min-h-screen bg-ivoire text-gris-pierre;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-vert-foret tracking-tight;
+  }
+
+  a {
+    @apply text-vert-foret transition-colors hover:text-terra-cuite;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-4 py-16 md:px-12 lg:px-20;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-semibold text-vert-foret;
+  }
+}
